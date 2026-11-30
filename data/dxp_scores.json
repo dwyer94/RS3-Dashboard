@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:18:45.884148+00:00",
+  "generated_at": "2026-11-30T12:44:56.207685+00:00",
   "next_event": null,
   "all_events": [],
   "top_movers": [
@@ -8,7 +8,7 @@
       "item_name": "Dragonfruit seed",
       "pre_lift_pct": 36.6517987484133,
       "during_lift_pct": 63.225821992449674,
-      "post_lift_pct": 66.51851476719884,
+      "post_lift_pct": 67.40432536174731,
       "events_observed": 6
     },
     {
@@ -16,7 +16,7 @@
       "item_name": "Ring of duelling (8)",
       "pre_lift_pct": 33.5422120243057,
       "during_lift_pct": 60.43891904902528,
-      "post_lift_pct": 89.91549257004223,
+      "post_lift_pct": 94.514306009826,
       "events_observed": 6
     },
     {
@@ -24,7 +24,7 @@
       "item_name": "Antisanguine (4)",
       "pre_lift_pct": 29.316267129478973,
       "during_lift_pct": 104.79806197346059,
-      "post_lift_pct": 74.99367248797772,
+      "post_lift_pct": 81.28683515927251,
       "events_observed": 2
     },
     {
@@ -32,7 +32,7 @@
       "item_name": "Mithril platelegs",
       "pre_lift_pct": 28.24788344220606,
       "during_lift_pct": 31.255805173051904,
-      "post_lift_pct": 42.9494061838417,
+      "post_lift_pct": 42.373273345940774,
       "events_observed": 6
     },
     {
@@ -40,7 +40,7 @@
       "item_name": "Meat pie",
       "pre_lift_pct": 27.142593973378425,
       "during_lift_pct": 73.53217006943719,
-      "post_lift_pct": 26.072455909073188,
+      "post_lift_pct": 25.795789325128972,
       "events_observed": 6
     },
     {
@@ -56,7 +56,7 @@
       "item_name": "Sanguine spines",
       "pre_lift_pct": -25.82184486355249,
       "during_lift_pct": -17.719069011275753,
-      "post_lift_pct": 16.698587886519302,
+      "post_lift_pct": 8.308403587568078,
       "events_observed": 2
     },
     {
@@ -64,7 +64,7 @@
       "item_name": "Pot of cream",
       "pre_lift_pct": 24.615149159392153,
       "during_lift_pct": 21.13151339119961,
-      "post_lift_pct": -8.975431717597932,
+      "post_lift_pct": -8.234945411894236,
       "events_observed": 6
     },
     {
@@ -80,7 +80,7 @@
       "item_name": "Beer",
       "pre_lift_pct": 24.166729272056273,
       "during_lift_pct": 19.55699761088155,
-      "post_lift_pct": 6.656070137440135,
+      "post_lift_pct": 4.875138626778896,
       "events_observed": 6
     },
     {
@@ -88,7 +88,7 @@
       "item_name": "Silver spines",
       "pre_lift_pct": -24.085610552350225,
       "during_lift_pct": -27.50035456595504,
-      "post_lift_pct": 13.224068594307752,
+      "post_lift_pct": 8.517090517219343,
       "events_observed": 2
     },
     {
@@ -96,7 +96,7 @@
       "item_name": "Bowl",
       "pre_lift_pct": 23.862609574371323,
       "during_lift_pct": 11.587895772273615,
-      "post_lift_pct": 22.696667964264073,
+      "post_lift_pct": 21.000785227489143,
       "events_observed": 6
     },
     {
@@ -104,7 +104,7 @@
       "item_name": "Wendlewick ale",
       "pre_lift_pct": 23.400307898788146,
       "during_lift_pct": 46.12358455791394,
-      "post_lift_pct": 60.831672822233195,
+      "post_lift_pct": 60.85535734439798,
       "events_observed": 2
     },
     {
@@ -128,7 +128,7 @@
       "item_name": "Jade bolt tips",
       "pre_lift_pct": 21.62102374623962,
       "during_lift_pct": 53.336500177327856,
-      "post_lift_pct": 25.633861205634,
+      "post_lift_pct": 22.363664387050083,
       "events_observed": 6
     },
     {
@@ -152,7 +152,7 @@
       "item_name": "Rope",
       "pre_lift_pct": -18.3474429618595,
       "during_lift_pct": -16.01478120447306,
-      "post_lift_pct": 0.7531200090258889,
+      "post_lift_pct": 1.1755204314263104,
       "events_observed": 6
     },
     {
@@ -168,7 +168,7 @@
       "item_name": "Resonant anima of Bik (tradeable)",
       "pre_lift_pct": -18.28294663459499,
       "during_lift_pct": -25.118582041658964,
-      "post_lift_pct": -14.401707588520777,
+      "post_lift_pct": -22.00491519172838,
       "events_observed": 6
     },
     {
@@ -192,7 +192,7 @@
       "item_name": "Guarana seed",
       "pre_lift_pct": 17.907469202843615,
       "during_lift_pct": 17.249086809061172,
-      "post_lift_pct": 39.73023494137905,
+      "post_lift_pct": 40.01590459121056,
       "events_observed": 6
     },
     {
@@ -208,7 +208,7 @@
       "item_name": "Mithril arrow",
       "pre_lift_pct": 17.3010483626994,
       "during_lift_pct": 4.784151479580973,
-      "post_lift_pct": 3.2783131863915544,
+      "post_lift_pct": 4.4948264029047715,
       "events_observed": 6
     },
     {
@@ -216,7 +216,7 @@
       "item_name": "Grimy harralander",
       "pre_lift_pct": 17.040693057229777,
       "during_lift_pct": 11.289481008499502,
-      "post_lift_pct": -9.897204054671928,
+      "post_lift_pct": -10.349074273984005,
       "events_observed": 6
     },
     {
@@ -232,7 +232,7 @@
       "item_name": "Varrock teleport (item)",
       "pre_lift_pct": 16.89243769924564,
       "during_lift_pct": 24.317941628416566,
-      "post_lift_pct": 23.20723951643208,
+      "post_lift_pct": 24.056789768652745,
       "events_observed": 6
     },
     {
@@ -256,7 +256,7 @@
       "item_name": "Desert goat horn",
       "pre_lift_pct": 16.71410310732201,
       "during_lift_pct": 57.363687428106644,
-      "post_lift_pct": 73.25480244852388,
+      "post_lift_pct": 74.44280363652507,
       "events_observed": 6
     },
     {
@@ -264,7 +264,7 @@
       "item_name": "Dinosaur claws",
       "pre_lift_pct": 16.533828494968088,
       "during_lift_pct": 33.64993996336484,
-      "post_lift_pct": 1.1774532814862404,
+      "post_lift_pct": 3.5948833912240423,
       "events_observed": 6
     },
     {
@@ -272,7 +272,7 @@
       "item_name": "Broken memento",
       "pre_lift_pct": 16.507138656740405,
       "during_lift_pct": 10.008970598145634,
-      "post_lift_pct": 2.5067863260785805,
+      "post_lift_pct": -0.09129466396220898,
       "events_observed": 6
     },
     {
@@ -288,7 +288,7 @@
       "item_name": "Adamant bolts",
       "pre_lift_pct": 16.00413419981821,
       "during_lift_pct": 34.14216387215001,
-      "post_lift_pct": 40.302635236335874,
+      "post_lift_pct": 38.47786541156605,
       "events_observed": 6
     },
     {
@@ -296,7 +296,7 @@
       "item_name": "Cosmic talisman",
       "pre_lift_pct": 15.950320611606454,
       "during_lift_pct": 29.86439135420778,
-      "post_lift_pct": 30.1353902487565,
+      "post_lift_pct": 30.306891172137124,
       "events_observed": 6
     },
     {
@@ -328,7 +328,7 @@
       "item_name": "Iron full helm",
       "pre_lift_pct": -15.235415389956293,
       "during_lift_pct": -15.178168457983004,
-      "post_lift_pct": 0.12594722407397774,
+      "post_lift_pct": -0.7004883849703264,
       "events_observed": 6
     },
     {
@@ -368,7 +368,7 @@
       "item_name": "Sapphire bolt tips",
       "pre_lift_pct": 15.007639971188977,
       "during_lift_pct": -12.054629674961397,
-      "post_lift_pct": -12.789763243821342,
+      "post_lift_pct": -13.460634502927896,
       "events_observed": 6
     },
     {
@@ -400,7 +400,7 @@
       "item_name": "Morchella mushroom spore",
       "pre_lift_pct": 14.622300329823547,
       "during_lift_pct": 8.542716887028805,
-      "post_lift_pct": -9.908609737666639,
+      "post_lift_pct": -7.95349921112754,
       "events_observed": 6
     },
     {
@@ -408,7 +408,7 @@
       "item_name": "Spider silk gloves",
       "pre_lift_pct": 14.470447727841535,
       "during_lift_pct": 6.148869210087993,
-      "post_lift_pct": -0.9588726556255852,
+      "post_lift_pct": 1.3512703794641447,
       "events_observed": 6
     },
     {
@@ -432,7 +432,7 @@
       "item_name": "Legatus's Emberstaff",
       "pre_lift_pct": -13.96333786702668,
       "during_lift_pct": -12.663014472603846,
-      "post_lift_pct": -5.502408363108303,
+      "post_lift_pct": -6.917337288338625,
       "events_observed": 2
     },
     {
@@ -440,7 +440,7 @@
       "item_name": "Cosmic rune",
       "pre_lift_pct": 13.919326914027613,
       "during_lift_pct": 4.538906810837258,
-      "post_lift_pct": -2.69310237935459,
+      "post_lift_pct": -2.8872268287981893,
       "events_observed": 6
     },
     {
@@ -448,7 +448,7 @@
       "item_name": "Ruby ring",
       "pre_lift_pct": 13.788640002837653,
       "during_lift_pct": 7.173228331611567,
-      "post_lift_pct": 29.02939329542727,
+      "post_lift_pct": 29.058247973238302,
       "events_observed": 6
     },
     {
@@ -456,7 +456,7 @@
       "item_name": "Body talisman",
       "pre_lift_pct": 13.701402685819303,
       "during_lift_pct": 42.54977213528346,
-      "post_lift_pct": 26.02176148271474,
+      "post_lift_pct": 26.43742659086276,
       "events_observed": 6
     },
     {
@@ -472,7 +472,7 @@
       "item_name": "Mithril hatchet",
       "pre_lift_pct": 13.54908960803551,
       "during_lift_pct": 1.8584878773789992,
-      "post_lift_pct": 2.190448293027597,
+      "post_lift_pct": 1.3813493169225108,
       "events_observed": 6
     },
     {
@@ -512,7 +512,7 @@
       "item_name": "Mystic gloves",
       "pre_lift_pct": -13.253255925043023,
       "during_lift_pct": -4.106014858309335,
-      "post_lift_pct": -4.491285259607843,
+      "post_lift_pct": -3.5689575233999804,
       "events_observed": 6
     },
     {
@@ -520,7 +520,7 @@
       "item_name": "Traveller's necklace (new)",
       "pre_lift_pct": -13.187179613342096,
       "during_lift_pct": -12.863161411840558,
-      "post_lift_pct": -9.227137605142788,
+      "post_lift_pct": -9.431371569563016,
       "events_observed": 6
     },
     {
@@ -536,7 +536,7 @@
       "item_name": "Bronze gauntlets",
       "pre_lift_pct": 13.131362794238058,
       "during_lift_pct": 57.133037436454856,
-      "post_lift_pct": 151.31039408687383,
+      "post_lift_pct": 169.1236233286745,
       "events_observed": 6
     },
     {
@@ -544,7 +544,7 @@
       "item_name": "Hard leather body",
       "pre_lift_pct": 13.111383135188635,
       "during_lift_pct": -1.6358241804928706,
-      "post_lift_pct": 6.7698960126919285,
+      "post_lift_pct": 8.129650546507897,
       "events_observed": 6
     },
     {
@@ -560,7 +560,7 @@
       "item_name": "Rune bolts",
       "pre_lift_pct": 13.00684591049047,
       "during_lift_pct": -12.896779175623342,
-      "post_lift_pct": -18.683917029874095,
+      "post_lift_pct": -18.97634809153593,
       "events_observed": 6
     },
     {
@@ -568,7 +568,7 @@
       "item_name": "Augmentation dissolver",
       "pre_lift_pct": -12.967184314851783,
       "during_lift_pct": -13.69068032580508,
-      "post_lift_pct": -11.312337128021976,
+      "post_lift_pct": -11.597770388208254,
       "events_observed": 6
     },
     {
@@ -592,7 +592,7 @@
       "item_name": "Leather boots",
       "pre_lift_pct": -12.847509503339191,
       "during_lift_pct": -14.17382600056402,
-      "post_lift_pct": -8.32964493577942,
+      "post_lift_pct": -7.718672896235954,
       "events_observed": 6
     },
     {
@@ -608,7 +608,7 @@
       "item_name": "Grimy marrentill",
       "pre_lift_pct": -12.626090381913425,
       "during_lift_pct": -18.218680077050088,
-      "post_lift_pct": -22.754571082541375,
+      "post_lift_pct": -24.066175628647265,
       "events_observed": 6
     },
     {
@@ -624,7 +624,7 @@
       "item_name": "Adrenaline crystal",
       "pre_lift_pct": 12.597037531901083,
       "during_lift_pct": 9.239251237927137,
-      "post_lift_pct": 4.279632800756613,
+      "post_lift_pct": 5.31643383755765,
       "events_observed": 6
     },
     {
@@ -632,7 +632,7 @@
       "item_name": "Jug of wine",
       "pre_lift_pct": -12.395114255648465,
       "during_lift_pct": -4.469954978616596,
-      "post_lift_pct": -3.9557395609167294,
+      "post_lift_pct": -6.600333509858504,
       "events_observed": 6
     },
     {
@@ -640,7 +640,7 @@
       "item_name": "Brown apron",
       "pre_lift_pct": -12.272447229502525,
       "during_lift_pct": -20.692471977603876,
-      "post_lift_pct": -26.888021766042772,
+      "post_lift_pct": -27.03110056926459,
       "events_observed": 6
     },
     {
@@ -656,7 +656,7 @@
       "item_name": "Clean marrentill",
       "pre_lift_pct": -12.186648554638705,
       "during_lift_pct": -13.09843332751273,
-      "post_lift_pct": -13.731630264754664,
+      "post_lift_pct": -13.603396264419468,
       "events_observed": 6
     },
     {
@@ -720,7 +720,7 @@
       "item_name": "Marrentill potion (unfinished)",
       "pre_lift_pct": -11.725761916423743,
       "during_lift_pct": -20.235445219228748,
-      "post_lift_pct": -20.94710179936496,
+      "post_lift_pct": -20.080756928679346,
       "events_observed": 6
     },
     {
@@ -728,7 +728,7 @@
       "item_name": "Emerald ring",
       "pre_lift_pct": 11.640571431151455,
       "during_lift_pct": 19.925741158598072,
-      "post_lift_pct": 13.986670130280345,
+      "post_lift_pct": 17.077404928332218,
       "events_observed": 6
     },
     {
@@ -736,7 +736,7 @@
       "item_name": "Earth talisman",
       "pre_lift_pct": -11.627748210241352,
       "during_lift_pct": -4.8092432293194864,
-      "post_lift_pct": -10.20270705803961,
+      "post_lift_pct": -9.529636221034348,
       "events_observed": 6
     },
     {
@@ -760,7 +760,7 @@
       "item_name": "Spider venom",
       "pre_lift_pct": -11.533316460100215,
       "during_lift_pct": -10.776280771785764,
-      "post_lift_pct": -12.874814060378679,
+      "post_lift_pct": -12.555981970456306,
       "events_observed": 6
     },
     {
@@ -776,7 +776,7 @@
       "item_name": "Cave nightshade seed",
       "pre_lift_pct": 11.516577222369344,
       "during_lift_pct": 1.9231567251121526,
-      "post_lift_pct": 28.801016721835072,
+      "post_lift_pct": 28.82802634031893,
       "events_observed": 6
     },
     {
@@ -800,17 +800,17 @@
       "item_name": "Mycelial webbing",
       "pre_lift_pct": 11.370991282655865,
       "during_lift_pct": 2.2267404307723373,
-      "post_lift_pct": 13.110337545901109,
+      "post_lift_pct": 11.275513892895638,
       "events_observed": 6
     }
   ],
   "avg_pre_lift_pct": 0.06,
   "avg_during_lift_pct": 0.33,
-  "avg_post_lift_pct": 0.48,
+  "avg_post_lift_pct": 0.5,
   "scored_items": 7174,
   "sync_status": {
     "ok": true,
-    "last_sync": "2026-11-29T11:18:42.818525+00:00",
+    "last_sync": "2026-11-30T12:44:53.282232+00:00",
     "error": null
   }
 }
