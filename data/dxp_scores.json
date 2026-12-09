@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:50:56.990287+00:00",
+  "generated_at": "2026-12-09T15:48:28.198728+00:00",
   "next_event": null,
   "all_events": [],
   "top_movers": [
@@ -810,7 +810,7 @@
   "scored_items": 7174,
   "sync_status": {
     "ok": true,
-    "last_sync": "2026-12-08T13:50:52.953237+00:00",
+    "last_sync": "2026-12-09T15:48:24.229028+00:00",
     "error": null
   }
 }
