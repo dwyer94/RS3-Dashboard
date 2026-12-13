@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:35:26.050358+00:00",
+  "generated_at": "2026-12-13T16:54:49.732600+00:00",
   "next_event": null,
   "all_events": [],
   "top_movers": [
@@ -429,7 +429,7 @@
     },
     {
       "item_id": 59917,
-      "item_name": "Legatus's Emberstaff",
+      "item_name": "Legatus's emberstaff",
       "pre_lift_pct": -13.96333786702668,
       "during_lift_pct": -12.663014472603846,
       "post_lift_pct": -6.917337288338625,
@@ -810,7 +810,7 @@
   "scored_items": 7174,
   "sync_status": {
     "ok": true,
-    "last_sync": "2026-12-12T17:35:22.093560+00:00",
+    "last_sync": "2026-12-13T16:54:45.747639+00:00",
     "error": null
   }
 }
